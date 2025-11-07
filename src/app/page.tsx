@@ -34,6 +34,7 @@ export default function Home() {
           </ul>
         </section>
       </div>
+      <h1>Hi Kai!!!</h1>
     </div>
   );
 }
